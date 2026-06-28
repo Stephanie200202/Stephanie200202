@@ -49,7 +49,7 @@ Stephanie brings an incredible level of dedication to backend architecture. Her 
 
 Let's Connect!
 Location:Lagos, Nigeria
-LinkedIn:[Your LinkedIn Profile Link]
+LinkedIn:https://ng.linkedin.com/in/madunagu-chinecherem-749a81391
 Email: madunaguchinecherem@gmail.com 
 
 
